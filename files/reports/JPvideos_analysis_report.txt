@@ -1,0 +1,153 @@
+================================================================================
+DATASET ANALYSIS REPORT: JPvideos
+Generated: 2025-12-09 19:40:28
+================================================================================
+
+1. BASIC INFORMATION
+--------------------------------------------------------------------------------
+Original Record Count:    20,523
+Cleaned Record Count:     12,912
+Records Removed:          7,611
+Duplicates Removed:       7,611
+Total Features (Columns): 16
+
+2. FEATURE INFORMATION
+--------------------------------------------------------------------------------
+Numeric Features (5): category_id, views, likes, dislikes, comment_count
+Text Features (8):    video_id, trending_date, title, channel_title, publish_time, tags, thumbnail_link, description
+
+3. MISSING VALUES (After Cleaning)
+--------------------------------------------------------------------------------
+No missing values found!
+
+4. NUMERIC FEATURES STATISTICS
+--------------------------------------------------------------------------------
+
+category_id:
+  Mean:              19.72
+  Standard Deviation: 6.68
+  Median:            22.00
+  Min:               1.00
+  Max:               29.00
+  25th Percentile:   17.00
+  75th Percentile:   24.00
+
+views:
+  Mean:              193014.78
+  Standard Deviation: 899458.07
+  Median:            44897.00
+  Min:               798.00
+  Max:               62796390.00
+  25th Percentile:   12958.25
+  75th Percentile:   128786.25
+
+likes:
+  Mean:              6379.89
+  Standard Deviation: 62185.81
+  Median:            460.00
+  Min:               0.00
+  Max:               4470923.00
+  25th Percentile:   88.00
+  75th Percentile:   1808.25
+
+dislikes:
+  Mean:              249.90
+  Standard Deviation: 1717.09
+  Median:            29.00
+  Min:               0.00
+  Max:               119053.00
+  25th Percentile:   7.00
+  75th Percentile:   121.00
+
+comment_count:
+  Mean:              884.37
+  Standard Deviation: 10181.73
+  Median:            91.00
+  Min:               0.00
+  Max:               905925.00
+  25th Percentile:   12.00
+  75th Percentile:   363.00
+
+5. TEXT FEATURES STATISTICS
+--------------------------------------------------------------------------------
+
+video_id:
+  Unique Values: 12,912
+  Most Common Values:
+    1. '5ugKfHgsmYw': 1 (0.01%)
+    2. 'ohObafdd34Y': 1 (0.01%)
+    3. 'aBr2kKAHN6M': 1 (0.01%)
+    4. '5wNnwChvmsQ': 1 (0.01%)
+    5. 'B7J47qFvdsk': 1 (0.01%)
+
+trending_date:
+  Unique Values: 121
+  Most Common Values:
+    1. '18.18.04': 154 (1.19%)
+    2. '18.20.04': 148 (1.15%)
+    3. '18.19.04': 147 (1.14%)
+    4. '18.17.04': 146 (1.13%)
+    5. '18.25.04': 144 (1.12%)
+
+title:
+  Unique Values: 12,866
+  Most Common Values:
+    1. 'ãªã¯ã¨ã¹ããå³èã§å¼¾ãèªãã¾ãï¼ï¼...': 13 (0.10%)
+    2. 'ãå¹ãããè² ããè©±é¡ã®é¢ç½ãç»åé...': 12 (0.09%)
+    3. 'æ°´æå¤8æ30åã¯âKAZUYAã®ï¼æå³æ·±ï¼ï½...': 3 (0.02%)
+    4. 'è¶æãå¿é Ghost Live Distribution': 3 (0.02%)
+    5. 'ä¹æ¨å46 20th ãã·ã³ã¯ã­ãã·ãã£ãã...': 2 (0.02%)
+
+channel_title:
+  Unique Values: 4,617
+  Most Common Values:
+    1. 'DHCãã¬ã': 82 (0.64%)
+    2. 'é£ãããã§ãããã': 79 (0.61%)
+    3. 'MAXé´æ¨ TV': 64 (0.50%)
+    4. 'é£ãããé£¯': 59 (0.46%)
+    5. 'TV Derana': 59 (0.46%)
+
+publish_time:
+  Unique Values: 12,344
+  Most Common Values:
+    1. '2018-03-01 03:00:00': 5 (0.04%)
+    2. '2018-03-01 03:00:01': 5 (0.04%)
+    3. '2018-06-08 10:00:02': 5 (0.04%)
+    4. '2018-05-14 08:00:01': 5 (0.04%)
+    5. '2018-05-28 09:00:01': 5 (0.04%)
+
+tags:
+  Unique Values: 8,624
+  Most Common Values:
+    1. '[none]': 2,017 (15.62%)
+    2. 'Fishing|"bassfishing"|"é£ã"|"ãã¹é£ã"|"ã...': 79 (0.61%)
+    3. 'æç|"ãã­ã°"|"ã¨ã³ã¿ã¼ãã¤ã¡ã³ã"|"...': 59 (0.46%)
+    4. 'Sri Lanka|"Sinhala"|"TV Derana"|"Derana"|"DTV"|"La...': 47 (0.36%)
+    5. 'ãã¼ãã|"ä½è³ããã§ããã"|"é£ãã...': 46 (0.36%)
+
+thumbnail_link:
+  Unique Values: 12,912
+  Most Common Values:
+    1. 'https://i.ytimg.com/vi/5ugKfHgsmYw/default.jpg': 1 (0.01%)
+    2. 'https://i.ytimg.com/vi/ohObafdd34Y/default.jpg': 1 (0.01%)
+    3. 'https://i.ytimg.com/vi/aBr2kKAHN6M/default.jpg': 1 (0.01%)
+    4. 'https://i.ytimg.com/vi/5wNnwChvmsQ/default.jpg': 1 (0.01%)
+    5. 'https://i.ytimg.com/vi/B7J47qFvdsk/default.jpg': 1 (0.01%)
+
+description:
+  Unique Values: 10,518
+  Most Common Values:
+    1. 'Unknown': 1,342 (10.39%)
+    2. 'èª¬æ': 66 (0.51%)
+    3. 'Deweni Inima\nwatch all Episodes :- https://goo.gl...': 34 (0.26%)
+    4. 'Deweni Inimawatch all Episodes :- https://goo.gl/s...': 24 (0.19%)
+    5. 'KohachannelãLINEçãæ¿ãã¯ãã¡ã\nhttps:...': 20 (0.15%)
+
+6. DATA QUALITY SUMMARY
+--------------------------------------------------------------------------------
+Data Completeness: 100.00%
+Data Quality Score: Excellent
+
+================================================================================
+END OF REPORT
+================================================================================

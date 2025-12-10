@@ -1,0 +1,82 @@
+================================================================================
+COMPREHENSIVE ANALYSIS REPORT: MERGED DATASET
+Generated: 2025-12-09 19:42:40
+================================================================================
+
+1. DATASET OVERVIEW
+--------------------------------------------------------------------------------
+Total Records:              159,824
+Total Features:             16
+Numeric Features:           5
+Text Features:              7
+Source Files Merged:        9
+Global Duplicates Removed:  16,743
+
+2. RECORDS BY SOURCE FILE
+--------------------------------------------------------------------------------
+RUvideos: 33,612 records (21.03%)
+MXvideos: 31,292 records (19.58%)
+DEvideos: 22,574 records (14.12%)
+CAvideos: 20,203 records (12.64%)
+INvideos: 16,307 records (10.20%)
+KRvideos: 15,782 records (9.87%)
+JPvideos: 12,296 records (7.69%)
+USvideos: 5,985 records (3.74%)
+GBvideos: 1,773 records (1.11%)
+
+3. NUMERIC FEATURES SUMMARY
+--------------------------------------------------------------------------------
+
+category_id:
+  Count:              159,824
+  Mean:               21.01
+  Standard Deviation: 6.69
+  Median:             24.00
+  Min:                1.00
+  Max:                44.00
+  Range:              43.00
+
+views:
+  Count:              159,824
+  Mean:               207841.03
+  Standard Deviation: 674881.20
+  Median:             68109.50
+  Min:                117.00
+  Max:                62796390.00
+  Range:              62796273.00
+
+likes:
+  Count:              159,824
+  Mean:               7618.42
+  Standard Deviation: 32502.90
+  Median:             1287.00
+  Min:                0.00
+  Max:                4470923.00
+  Range:              4470923.00
+
+dislikes:
+  Count:              159,824
+  Mean:               444.99
+  Standard Deviation: 3421.95
+  Median:             70.00
+  Min:                0.00
+  Max:                629120.00
+  Range:              629120.00
+
+comment_count:
+  Count:              159,824
+  Mean:               1095.51
+  Standard Deviation: 6175.62
+  Median:             212.00
+  Min:                0.00
+  Max:                905925.00
+  Range:              905925.00
+
+4. DATA QUALITY ASSESSMENT
+--------------------------------------------------------------------------------
+Overall Completeness:  100.00%
+Quality Rating:        Excellent
+
+================================================================================
+END OF REPORT
+================================================================================

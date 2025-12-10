@@ -1,0 +1,153 @@
+================================================================================
+DATASET ANALYSIS REPORT: DEvideos
+Generated: 2025-12-09 19:41:12
+================================================================================
+
+1. BASIC INFORMATION
+--------------------------------------------------------------------------------
+Original Record Count:    40,840
+Cleaned Record Count:     29,627
+Records Removed:          11,213
+Duplicates Removed:       11,213
+Total Features (Columns): 16
+
+2. FEATURE INFORMATION
+--------------------------------------------------------------------------------
+Numeric Features (5): category_id, views, likes, dislikes, comment_count
+Text Features (8):    video_id, trending_date, title, channel_title, publish_time, tags, thumbnail_link, description
+
+3. MISSING VALUES (After Cleaning)
+--------------------------------------------------------------------------------
+No missing values found!
+
+4. NUMERIC FEATURES STATISTICS
+--------------------------------------------------------------------------------
+
+category_id:
+  Mean:              20.92
+  Standard Deviation: 6.89
+  Median:            24.00
+  Min:               1.00
+  Max:               44.00
+  25th Percentile:   22.00
+  75th Percentile:   24.00
+
+views:
+  Mean:              322728.14
+  Standard Deviation: 947951.30
+  Median:            71399.00
+  Min:               518.00
+  Max:               39349927.00
+  25th Percentile:   16601.50
+  75th Percentile:   294538.50
+
+likes:
+  Mean:              12132.69
+  Standard Deviation: 55549.31
+  Median:            1675.00
+  Min:               0.00
+  Max:               3880074.00
+  25th Percentile:   345.00
+  75th Percentile:   6907.00
+
+dislikes:
+  Mean:              667.31
+  Standard Deviation: 4865.73
+  Median:            78.00
+  Min:               0.00
+  Max:               483937.00
+  25th Percentile:   19.00
+  75th Percentile:   309.00
+
+comment_count:
+  Mean:              1652.88
+  Standard Deviation: 9174.27
+  Median:            242.00
+  Min:               0.00
+  Max:               692311.00
+  25th Percentile:   53.00
+  75th Percentile:   913.00
+
+5. TEXT FEATURES STATISTICS
+--------------------------------------------------------------------------------
+
+video_id:
+  Unique Values: 29,627
+  Most Common Values:
+    1. 'LgVi6y5QIjM': 1 (0.00%)
+    2. 'Bayt7uQith4': 1 (0.00%)
+    3. '1ZAPwfrtAFY': 1 (0.00%)
+    4. 'AHtypnRk7JE': 1 (0.00%)
+    5. 'ZJ9We4bjcg0': 1 (0.00%)
+
+trending_date:
+  Unique Values: 204
+  Most Common Values:
+    1. '17.14.11': 200 (0.68%)
+    2. '18.12.01': 199 (0.67%)
+    3. '18.14.04': 199 (0.67%)
+    4. '18.15.03': 196 (0.66%)
+    5. '18.02.02': 191 (0.64%)
+
+title:
+  Unique Values: 29,517
+  Most Common Values:
+    1. 'ÕÖÕ²Õ«Õ² Õ´Õ«Õ¡ÖÕ¸ÖÕ´ ÔµÖÖÕ¡Õ¶Õ«Ö | LIVE fr...': 10 (0.03%)
+    2. 'Nur 2% aller Menschen schaffen diese 5 RÃ¤tsel..': 8 (0.03%)
+    3. 'Bruno Mars,Charlie Puth,Ed Sheeran Best Christmas ...': 7 (0.02%)
+    4. 'Most Popular Violin Covers of Popular Songs 2018 |...': 7 (0.02%)
+    5. 'Gute Nacht GruÃ fÃ¼r dich ðmit lieben GrÃ¼Ãen...': 7 (0.02%)
+
+channel_title:
+  Unique Values: 6,079
+  Most Common Values:
+    1. 'ÐÐ½Ð°ÑÐ¾Ð»Ð¸Ð¹ Ð¨Ð°ÑÐ¸Ð¹': 175 (0.59%)
+    2. 'Promiflash': 157 (0.53%)
+    3. 'Ruhrpottwache': 157 (0.53%)
+    4. 'Auf Streife': 147 (0.50%)
+    5. 'Galileo': 144 (0.49%)
+
+publish_time:
+  Unique Values: 28,257
+  Most Common Values:
+    1. '2018-05-17 17:00:03': 5 (0.02%)
+    2. '2018-03-22 15:00:01': 4 (0.01%)
+    3. '2018-05-07 14:00:01': 4 (0.01%)
+    4. '2017-12-22 18:30:00': 4 (0.01%)
+    5. '2018-02-18 15:00:03': 4 (0.01%)
+
+tags:
+  Unique Values: 23,375
+  Most Common Values:
+    1. '[none]': 2,407 (8.12%)
+    2. 'ÑÐ°ÑÐ¸Ð¹|"ÑÐ°ÑÐ¸Ð¹ Ð±Ð»Ð¾Ð³"|"Ð½Ð¾Ð²Ð¾Ðµ Ð²Ð¸Ð...': 160 (0.54%)
+    3. 'Sturm der Liebe': 104 (0.35%)
+    4. 'Rote Rosen': 84 (0.28%)
+    5. 'Tipps|"Tricks"|"diy"|"Mode"|"Gesund"|"Essen"|"Life...': 78 (0.26%)
+
+thumbnail_link:
+  Unique Values: 29,622
+  Most Common Values:
+    1. 'https://i.ytimg.com/vi/qEpV8HMX9Mg/default.jpg': 2 (0.01%)
+    2. 'https://i.ytimg.com/vi/KysNWXre_z8/default.jpg': 2 (0.01%)
+    3. 'https://i.ytimg.com/vi/l54HnwlYzos/default.jpg': 2 (0.01%)
+    4. 'https://i.ytimg.com/vi/5zGHUwkMaoo/default.jpg': 2 (0.01%)
+    5. 'https://i.ytimg.com/vi/5bniROfg5R0/default.jpg': 2 (0.01%)
+
+description:
+  Unique Values: 25,104
+  Most Common Values:
+    1. 'Unknown': 1,305 (4.40%)
+    2. 'ÐÐ¾Ð²Ð¾ÑÑÐ¸ ÐÐÐ Ð½Ð°ÑÐµÐ³Ð¾ Ð¼Ð½ÐµÐ½Ð¸Ñ - ...': 115 (0.39%)
+    3. 'Esra Erol sÃ¼rprizlerle dolu yeni formatÄ±yla ekra...': 97 (0.33%)
+    4. 'Beni Affet'e dair her Åey startv.com.tr'de â ht...': 96 (0.32%)
+    5. 'AdÄ±nÄ± Sen Koy'a dair her Åey startv.com.tr'de â...': 82 (0.28%)
+
+6. DATA QUALITY SUMMARY
+--------------------------------------------------------------------------------
+Data Completeness: 100.00%
+Data Quality Score: Excellent
+
+================================================================================
+END OF REPORT
+================================================================================

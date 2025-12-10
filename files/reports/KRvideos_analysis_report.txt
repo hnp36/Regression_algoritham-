@@ -1,0 +1,153 @@
+================================================================================
+DATASET ANALYSIS REPORT: KRvideos
+Generated: 2025-12-09 19:40:23
+================================================================================
+
+1. BASIC INFORMATION
+--------------------------------------------------------------------------------
+Original Record Count:    34,567
+Cleaned Record Count:     15,876
+Records Removed:          18,691
+Duplicates Removed:       18,691
+Total Features (Columns): 16
+
+2. FEATURE INFORMATION
+--------------------------------------------------------------------------------
+Numeric Features (5): category_id, views, likes, dislikes, comment_count
+Text Features (8):    video_id, trending_date, title, channel_title, publish_time, tags, thumbnail_link, description
+
+3. MISSING VALUES (After Cleaning)
+--------------------------------------------------------------------------------
+No missing values found!
+
+4. NUMERIC FEATURES STATISTICS
+--------------------------------------------------------------------------------
+
+category_id:
+  Mean:              21.37
+  Standard Deviation: 6.39
+  Median:            24.00
+  Min:               1.00
+  Max:               44.00
+  25th Percentile:   22.00
+  75th Percentile:   25.00
+
+views:
+  Mean:              243673.94
+  Standard Deviation: 1170657.55
+  Median:            73327.00
+  Min:               2050.00
+  Max:               62796390.00
+  25th Percentile:   33104.50
+  75th Percentile:   167225.75
+
+likes:
+  Mean:              7551.82
+  Standard Deviation: 67322.41
+  Median:            1037.00
+  Min:               0.00
+  Max:               4470923.00
+  25th Percentile:   300.00
+  75th Percentile:   2841.25
+
+dislikes:
+  Mean:              277.60
+  Standard Deviation: 7295.18
+  Median:            44.00
+  Min:               0.00
+  Max:               884965.00
+  25th Percentile:   14.00
+  75th Percentile:   109.00
+
+comment_count:
+  Mean:              1249.53
+  Standard Deviation: 12157.74
+  Median:            240.00
+  Min:               0.00
+  Max:               905925.00
+  25th Percentile:   71.00
+  75th Percentile:   642.00
+
+5. TEXT FEATURES STATISTICS
+--------------------------------------------------------------------------------
+
+video_id:
+  Unique Values: 15,876
+  Most Common Values:
+    1. 'RxGQe4EeEpA': 1 (0.01%)
+    2. 'hH7wVE8OlQ0': 1 (0.01%)
+    3. '9V8bnWUmE9U': 1 (0.01%)
+    4. '0_8py-t5R80': 1 (0.01%)
+    5. 'bk55RbxiQdI': 1 (0.01%)
+
+trending_date:
+  Unique Values: 204
+  Most Common Values:
+    1. '17.14.11': 178 (1.12%)
+    2. '18.14.04': 161 (1.01%)
+    3. '18.12.01': 138 (0.87%)
+    4. '17.23.11': 128 (0.81%)
+    5. '18.03.02': 124 (0.78%)
+
+title:
+  Unique Values: 15,841
+  Most Common Values:
+    1. 'ë¸ë²  ì¤ìê° ì¤í¸ë¦¬ë°': 15 (0.09%)
+    2. 'Bruno Mars,Charlie Puth,Ed Sheeran Best Christmas ...': 5 (0.03%)
+    3. 'ì¤ì´ë ì¢í ë¶ëª¨ë ìë¹  ìë§ ë¹í ë...': 3 (0.02%)
+    4. '[ìµëìì°ê³µê°]ë¹í¸ì½ì¸ ë¨í+ì¤ì ê¸°...': 2 (0.01%)
+    5. 'ë ë¡ì ë¼ì´ë¸ 1ì¼ì°¨': 2 (0.01%)
+
+channel_title:
+  Unique Values: 3,986
+  Most Common Values:
+    1. 'ëë´ë°íê¸°': 153 (0.96%)
+    2. 'ì ìíì': 140 (0.88%)
+    3. 'ì ê·ì¬TV': 123 (0.77%)
+    4. 'ì¤ì°½ì¤ì¹¼ë¼ì¸ì TV': 111 (0.70%)
+    5. 'TV Derana': 103 (0.65%)
+
+publish_time:
+  Unique Values: 15,652
+  Most Common Values:
+    1. '2018-03-07 09:00:01': 5 (0.03%)
+    2. '2018-05-29 08:00:01': 4 (0.03%)
+    3. '2017-12-14 10:00:02': 4 (0.03%)
+    4. '2018-01-17 09:00:01': 4 (0.03%)
+    5. '2018-05-28 09:00:01': 3 (0.02%)
+
+tags:
+  Unique Values: 10,499
+  Most Common Values:
+    1. '[none]': 3,514 (22.13%)
+    2. 'ì² êµ¬|"BJì² êµ¬"|"ìíë¦¬ì¹´ì² êµ¬"|"afreecaTV"...': 68 (0.43%)
+    3. 'Sri Lanka|"Sinhala"|"TV Derana"|"Derana"|"DTV"|"La...': 64 (0.40%)
+    4. 'í´ëìë¡ì;|"clash;"|"royale;"|"ë³´ê²¸;"|"ë³´...': 54 (0.34%)
+    5. 'ë¨¹ë°©|"MUKBANG"|"ì ì¬"|"ìì¹¨"|"ì ë"|"eatin...': 46 (0.29%)
+
+thumbnail_link:
+  Unique Values: 15,874
+  Most Common Values:
+    1. 'https://i.ytimg.com/vi/6AH3XsWyyJ4/default.jpg': 2 (0.01%)
+    2. 'https://i.ytimg.com/vi/65wCVplhoFg/default.jpg': 2 (0.01%)
+    3. 'https://i.ytimg.com/vi/MdBywltqBb4/default.jpg': 1 (0.01%)
+    4. 'https://i.ytimg.com/vi/KzlKHmtsAeU/default.jpg': 1 (0.01%)
+    5. 'https://i.ytimg.com/vi/PhtH4uEM2Dg/default.jpg': 1 (0.01%)
+
+description:
+  Unique Values: 12,376
+  Most Common Values:
+    1. 'Unknown': 1,602 (10.09%)
+    2. 'Deweni Inima\nwatch all Episodes :- https://goo.gl...': 80 (0.50%)
+    3. 'ì¤ëª': 59 (0.37%)
+    4. ':: ìíë¦¬ì¹´TVìµì´ ìì°ì¸ì»¨ì BJ :: \n\n...': 57 (0.36%)
+    5. 'instagram - mgain83': 46 (0.29%)
+
+6. DATA QUALITY SUMMARY
+--------------------------------------------------------------------------------
+Data Completeness: 100.00%
+Data Quality Score: Excellent
+
+================================================================================
+END OF REPORT
+================================================================================

@@ -1,0 +1,153 @@
+================================================================================
+DATASET ANALYSIS REPORT: USvideos
+Generated: 2025-12-09 19:40:34
+================================================================================
+
+1. BASIC INFORMATION
+--------------------------------------------------------------------------------
+Original Record Count:    40,949
+Cleaned Record Count:     6,351
+Records Removed:          34,598
+Duplicates Removed:       34,598
+Total Features (Columns): 16
+
+2. FEATURE INFORMATION
+--------------------------------------------------------------------------------
+Numeric Features (5): category_id, views, likes, dislikes, comment_count
+Text Features (8):    video_id, trending_date, title, channel_title, publish_time, tags, thumbnail_link, description
+
+3. MISSING VALUES (After Cleaning)
+--------------------------------------------------------------------------------
+No missing values found!
+
+4. NUMERIC FEATURES STATISTICS
+--------------------------------------------------------------------------------
+
+category_id:
+  Mean:              20.44
+  Standard Deviation: 7.21
+  Median:            24.00
+  Min:               1.00
+  Max:               43.00
+  25th Percentile:   17.00
+  75th Percentile:   25.00
+
+views:
+  Mean:              758209.56
+  Standard Deviation: 1928993.10
+  Median:            270902.00
+  Min:               549.00
+  Max:               48431654.00
+  25th Percentile:   83511.00
+  75th Percentile:   751266.50
+
+likes:
+  Mean:              34493.57
+  Standard Deviation: 116243.87
+  Median:            7987.00
+  Min:               0.00
+  Max:               3880071.00
+  25th Percentile:   1908.00
+  75th Percentile:   25163.00
+
+dislikes:
+  Mean:              1427.22
+  Standard Deviation: 12078.81
+  Median:            242.00
+  Min:               0.00
+  Max:               629120.00
+  25th Percentile:   72.00
+  75th Percentile:   763.00
+
+comment_count:
+  Mean:              4501.71
+  Standard Deviation: 21460.22
+  Median:            921.00
+  Min:               0.00
+  Max:               733373.00
+  25th Percentile:   261.00
+  75th Percentile:   2845.00
+
+5. TEXT FEATURES STATISTICS
+--------------------------------------------------------------------------------
+
+video_id:
+  Unique Values: 6,351
+  Most Common Values:
+    1. '2kyS6SvSYSE': 1 (0.02%)
+    2. '1ZAPwfrtAFY': 1 (0.02%)
+    3. '5qpjK5DgCt4': 1 (0.02%)
+    4. 'puqaWrEC7tY': 1 (0.02%)
+    5. 'd380meD0W0M': 1 (0.02%)
+
+trending_date:
+  Unique Values: 204
+  Most Common Values:
+    1. '17.14.11': 200 (3.15%)
+    2. '18.12.01': 141 (2.22%)
+    3. '18.14.04': 104 (1.64%)
+    4. '18.02.02': 85 (1.34%)
+    5. '17.14.12': 69 (1.09%)
+
+title:
+  Unique Values: 6,343
+  Most Common Values:
+    1. 'Justice League - Movie Review': 2 (0.03%)
+    2. 'Selena Gomez, Marshmello - Wolves': 2 (0.03%)
+    3. 'Sia - Ho Ho Ho': 2 (0.03%)
+    4. 'NBA Bloopers - The Starters': 2 (0.03%)
+    5. 'Mission: Impossible - Fallout (2018) - Official Tr...': 2 (0.03%)
+
+channel_title:
+  Unique Values: 2,198
+  Most Common Values:
+    1. 'ESPN': 84 (1.32%)
+    2. 'TheEllenShow': 74 (1.17%)
+    3. 'The Tonight Show Starring Jimmy Fallon': 72 (1.13%)
+    4. 'Jimmy Kimmel Live': 70 (1.10%)
+    5. 'The Late Show with Stephen Colbert': 58 (0.91%)
+
+publish_time:
+  Unique Values: 6,268
+  Most Common Values:
+    1. '2017-11-17 05:00:00': 4 (0.06%)
+    2. '2017-12-13 15:00:01': 3 (0.05%)
+    3. '2017-11-17 05:00:01': 3 (0.05%)
+    4. '2018-01-12 05:00:01': 3 (0.05%)
+    5. '2018-02-16 14:00:03': 3 (0.05%)
+
+tags:
+  Unique Values: 5,836
+  Most Common Values:
+    1. '[none]': 265 (4.17%)
+    2. 'The Late Show|"Stephen Colbert"|"Colbert"|"Late Sh...': 27 (0.43%)
+    3. 'James Corden|"The Late Late Show"|"Colbert"|"late ...': 24 (0.38%)
+    4. 'ABC|"americanidol"|"idol"|"american idol"|"ryan"|"...': 13 (0.20%)
+    5. 'Viral|"Video"|"Epic"': 11 (0.17%)
+
+thumbnail_link:
+  Unique Values: 6,351
+  Most Common Values:
+    1. 'https://i.ytimg.com/vi/2kyS6SvSYSE/default.jpg': 1 (0.02%)
+    2. 'https://i.ytimg.com/vi/1ZAPwfrtAFY/default.jpg': 1 (0.02%)
+    3. 'https://i.ytimg.com/vi/5qpjK5DgCt4/default.jpg': 1 (0.02%)
+    4. 'https://i.ytimg.com/vi/puqaWrEC7tY/default.jpg': 1 (0.02%)
+    5. 'https://i.ytimg.com/vi/d380meD0W0M/default.jpg': 1 (0.02%)
+
+description:
+  Unique Values: 6,196
+  Most Common Values:
+    1. 'Unknown': 102 (1.61%)
+    2. 'Jukin Media Verified (Original) * For licensing / ...': 11 (0.17%)
+    3. 'âº Listen LIVE: http://power1051fm.com/\nâº Face...': 11 (0.17%)
+    4. 'thank you for watching this video please like and ...': 4 (0.06%)
+    5. ' ': 4 (0.06%)
+
+6. DATA QUALITY SUMMARY
+--------------------------------------------------------------------------------
+Data Completeness: 100.00%
+Data Quality Score: Excellent
+
+================================================================================
+END OF REPORT
+================================================================================

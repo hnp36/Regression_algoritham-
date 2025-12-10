@@ -1,0 +1,153 @@
+================================================================================
+DATASET ANALYSIS REPORT: CAvideos
+Generated: 2025-12-09 19:40:38
+================================================================================
+
+1. BASIC INFORMATION
+--------------------------------------------------------------------------------
+Original Record Count:    40,881
+Cleaned Record Count:     24,427
+Records Removed:          16,454
+Duplicates Removed:       16,454
+Total Features (Columns): 16
+
+2. FEATURE INFORMATION
+--------------------------------------------------------------------------------
+Numeric Features (5): category_id, views, likes, dislikes, comment_count
+Text Features (8):    video_id, trending_date, title, channel_title, publish_time, tags, thumbnail_link, description
+
+3. MISSING VALUES (After Cleaning)
+--------------------------------------------------------------------------------
+No missing values found!
+
+4. NUMERIC FEATURES STATISTICS
+--------------------------------------------------------------------------------
+
+category_id:
+  Mean:              21.20
+  Standard Deviation: 6.55
+  Median:            24.00
+  Min:               1.00
+  Max:               43.00
+  25th Percentile:   22.00
+  75th Percentile:   24.00
+
+views:
+  Mean:              486051.90
+  Standard Deviation: 1114345.71
+  Median:            220670.00
+  Min:               733.00
+  Max:               39349927.00
+  25th Percentile:   95230.00
+  75th Percentile:   492882.50
+
+likes:
+  Mean:              18398.37
+  Standard Deviation: 62848.01
+  Median:            4724.00
+  Min:               0.00
+  Max:               3880074.00
+  25th Percentile:   1342.50
+  75th Percentile:   14966.00
+
+dislikes:
+  Mean:              743.18
+  Standard Deviation: 4669.85
+  Median:            179.00
+  Min:               0.00
+  Max:               483943.00
+  25th Percentile:   64.00
+  75th Percentile:   488.00
+
+comment_count:
+  Mean:              2595.57
+  Standard Deviation: 10283.99
+  Median:            836.00
+  Min:               0.00
+  Max:               692311.00
+  25th Percentile:   266.00
+  75th Percentile:   2166.00
+
+5. TEXT FEATURES STATISTICS
+--------------------------------------------------------------------------------
+
+video_id:
+  Unique Values: 24,427
+  Most Common Values:
+    1. 'n1WpP7iowLc': 1 (0.00%)
+    2. '0dBIkQ4Mz1M': 1 (0.00%)
+    3. '5qpjK5DgCt4': 1 (0.00%)
+    4. 'd380meD0W0M': 1 (0.00%)
+    5. '2Vv-BfVoq4g': 1 (0.00%)
+
+trending_date:
+  Unique Values: 204
+  Most Common Values:
+    1. '17.14.11': 200 (0.82%)
+    2. '18.14.04': 199 (0.81%)
+    3. '18.15.03': 193 (0.79%)
+    4. '18.02.02': 186 (0.76%)
+    5. '18.12.01': 176 (0.72%)
+
+title:
+  Unique Values: 24,333
+  Most Common Values:
+    1. 'Deleted video': 9 (0.04%)
+    2. 'Bruno Mars,Charlie Puth,Ed Sheeran Best Christmas ...': 9 (0.04%)
+    3. 'Most Popular Violin Covers of Popular Songs 2018 |...': 6 (0.02%)
+    4. 'Merry Christmas 2018 - Top Christmas Songs Playlis...': 5 (0.02%)
+    5. 'Drake - God's Plan (Official Audio)': 4 (0.02%)
+
+channel_title:
+  Unique Values: 5,062
+  Most Common Values:
+    1. 'VikatanTV': 159 (0.65%)
+    2. 'SET India': 154 (0.63%)
+    3. 'MSNBC': 152 (0.62%)
+    4. 'RadaanMedia': 149 (0.61%)
+    5. 'The Young Turks': 147 (0.60%)
+
+publish_time:
+  Unique Values: 23,609
+  Most Common Values:
+    1. '2018-04-26 21:00:01': 5 (0.02%)
+    2. '2018-02-06 16:00:00': 4 (0.02%)
+    3. '2018-02-03 15:00:03': 4 (0.02%)
+    4. '2018-03-28 16:00:03': 4 (0.02%)
+    5. '2018-04-05 16:00:01': 4 (0.02%)
+
+tags:
+  Unique Values: 19,875
+  Most Common Values:
+    1. '[none]': 1,647 (6.74%)
+    2. 'the real|"daytime"|"talk show"|"women"|"tamera mow...': 110 (0.45%)
+    3. 'Vaani rani|"rani"|"Radhika in funny character"|"ve...': 101 (0.41%)
+    4. 'senegal|"video"|"divertissement"|"humour"|"youssou...': 72 (0.29%)
+    5. 'hkayet tounsia|"elhiwar ettounsi"|"denya okhra"|"o...': 66 (0.27%)
+
+thumbnail_link:
+  Unique Values: 24,418
+  Most Common Values:
+    1. 'https://i.ytimg.com/vi/hbw2IQCRlDk/default.jpg': 2 (0.01%)
+    2. 'https://i.ytimg.com/vi/0YVbVXOjJv4/default.jpg': 2 (0.01%)
+    3. 'https://i.ytimg.com/vi/fLO3JfrJ7cM/default.jpg': 2 (0.01%)
+    4. 'https://i.ytimg.com/vi/wpAmlGiQbiE/default.jpg': 2 (0.01%)
+    5. 'https://i.ytimg.com/vi/n4YzfOI_LEI/default.jpg': 2 (0.01%)
+
+description:
+  Unique Values: 21,536
+  Most Common Values:
+    1. 'Unknown': 973 (3.98%)
+    2. 'Subscribers Link: http://bit.ly/2qb69dZ\n\nConnect...': 114 (0.47%)
+    3. 'NewsONE delivers the Latest Updates, Headlines, Br...': 71 (0.29%)
+    4. 'âº Listen LIVE: http://power1051fm.com/\nâº Face...': 68 (0.28%)
+    5. 'âº DÃ©couvrez ElhiwarEttounsi : https://goo.gl/gx...': 58 (0.24%)
+
+6. DATA QUALITY SUMMARY
+--------------------------------------------------------------------------------
+Data Completeness: 100.00%
+Data Quality Score: Excellent
+
+================================================================================
+END OF REPORT
+================================================================================

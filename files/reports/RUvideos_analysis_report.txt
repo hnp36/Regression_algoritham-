@@ -1,0 +1,153 @@
+================================================================================
+DATASET ANALYSIS REPORT: RUvideos
+Generated: 2025-12-09 19:40:51
+================================================================================
+
+1. BASIC INFORMATION
+--------------------------------------------------------------------------------
+Original Record Count:    40,739
+Cleaned Record Count:     34,282
+Records Removed:          6,457
+Duplicates Removed:       6,457
+Total Features (Columns): 16
+
+2. FEATURE INFORMATION
+--------------------------------------------------------------------------------
+Numeric Features (5): category_id, views, likes, dislikes, comment_count
+Text Features (8):    video_id, trending_date, title, channel_title, publish_time, tags, thumbnail_link, description
+
+3. MISSING VALUES (After Cleaning)
+--------------------------------------------------------------------------------
+No missing values found!
+
+4. NUMERIC FEATURES STATISTICS
+--------------------------------------------------------------------------------
+
+category_id:
+  Mean:              20.30
+  Standard Deviation: 7.88
+  Median:            22.00
+  Min:               1.00
+  Max:               43.00
+  25th Percentile:   20.00
+  75th Percentile:   25.00
+
+views:
+  Mean:              155290.72
+  Standard Deviation: 526730.44
+  Median:            52110.00
+  Min:               117.00
+  Max:               39349927.00
+  25th Percentile:   18768.25
+  75th Percentile:   132139.50
+
+likes:
+  Mean:              8285.78
+  Standard Deviation: 41651.41
+  Median:            1409.50
+  Min:               0.00
+  Max:               3880074.00
+  25th Percentile:   329.00
+  75th Percentile:   5546.75
+
+dislikes:
+  Mean:              865.03
+  Standard Deviation: 4916.43
+  Median:            92.00
+  Min:               0.00
+  Max:               483957.00
+  25th Percentile:   25.00
+  75th Percentile:   354.00
+
+comment_count:
+  Mean:              1215.02
+  Standard Deviation: 7241.36
+  Median:            234.00
+  Min:               0.00
+  Max:               692311.00
+  25th Percentile:   60.00
+  75th Percentile:   809.00
+
+5. TEXT FEATURES STATISTICS
+--------------------------------------------------------------------------------
+
+video_id:
+  Unique Values: 34,282
+  Most Common Values:
+    1. 'gDuslQ9avLc': 1 (0.00%)
+    2. 'AOCJIFEA_jE': 1 (0.00%)
+    3. 'VAWNQDgwwOM': 1 (0.00%)
+    4. 'gknkFwKQfHg': 1 (0.00%)
+    5. '3sYvZcwzZr8': 1 (0.00%)
+
+trending_date:
+  Unique Values: 204
+  Most Common Values:
+    1. '17.14.11': 199 (0.58%)
+    2. '18.31.05': 197 (0.57%)
+    3. '18.15.03': 197 (0.57%)
+    4. '18.02.02': 197 (0.57%)
+    5. '18.12.01': 196 (0.57%)
+
+title:
+  Unique Values: 34,054
+  Most Common Values:
+    1. 'ÐÐ¾Ñ ÑÑÐ¾ Ð¿ÐµÑÐ½Ñ!!! ÐÐ¾ÑÐ»ÑÑÐ°Ð¹ÑÐµ!!...': 25 (0.07%)
+    2. 'ÐÐÐÐ¥ÐÐ ÐÐÐÐÐ¡Ð¢Ð Ð² 21.00': 19 (0.06%)
+    3. 'Ð¡ÐÐÐÐ Ð¡ÐÐÐ¨ÐÐÐ ÐÐÐÐÐ Ð ÐÐÐ Ð |...': 14 (0.04%)
+    4. 'ÕÖÕ²Õ«Õ² Õ´Õ«Õ¡ÖÕ¸ÖÕ´ ÔµÖÖÕ¡Õ¶Õ«Ö | LIVE fr...': 10 (0.03%)
+    5. 'ÐÑÐ°ÑÐ¸Ð²Ð°Ñ Ð¿ÐµÑÐ½Ñ Ð¾ ÐÑÐ±Ð²Ð¸!!! ÐÐ¾Ñ...': 8 (0.02%)
+
+channel_title:
+  Unique Values: 6,865
+  Most Common Values:
+    1. 'ÐÐ½Ð°ÑÐ¾Ð»Ð¸Ð¹ Ð¨Ð°ÑÐ¸Ð¹': 179 (0.52%)
+    2. 'Ð­ÑÐ¾ ÐÐ¾ÑÐºÐ²Ñ': 173 (0.50%)
+    3. 'ÐÐ¾Ð´Ð½ÑÐµ ÐÑÐ°ÐºÑÐ¸ÐºÐ¸ Ñ ÐÐ°ÑÐºÑÑÐµ Ð...': 163 (0.48%)
+    4. 'Ð Ð¾ÑÑÐ¸Ñ 24': 150 (0.44%)
+    5. 'Ð¡Ð»ÐµÐ´ - Ð½Ð¾Ð²ÑÐ¹ ÑÐµÐ·Ð¾Ð½': 146 (0.43%)
+
+publish_time:
+  Unique Values: 33,734
+  Most Common Values:
+    1. '2018-03-01 05:00:01': 6 (0.02%)
+    2. '2018-03-01 07:00:01': 5 (0.01%)
+    3. '2018-02-20 12:00:01': 4 (0.01%)
+    4. '2018-03-02 05:00:01': 4 (0.01%)
+    5. '2018-03-07 05:00:01': 4 (0.01%)
+
+tags:
+  Unique Values: 26,219
+  Most Common Values:
+    1. '[none]': 3,465 (10.11%)
+    2. 'ÑÐ°ÑÐ¸Ð¹|"ÑÐ°ÑÐ¸Ð¹ Ð±Ð»Ð¾Ð³"|"Ð½Ð¾Ð²Ð¾Ðµ Ð²Ð¸Ð...': 164 (0.48%)
+    3. 'ÑÐ»ÐµÐ´': 146 (0.43%)
+    4. 'ÐºÐ°Ð¼Ð¸ÐºÐ°Ð´Ð·Ðµ|"kamikadzedead"|"ÐºÐ°Ð¼Ð¸ÐºÐ°Ð´...': 103 (0.30%)
+    5. 'Ð¶Ð°Ð»Ð±ÑÑÐ°Ðº|"Ð¶Ð°Ð»Ð±ÑÑÐ°Ðº ÑÐ²"|"Ð°ÐºÑÑ...': 88 (0.26%)
+
+thumbnail_link:
+  Unique Values: 34,278
+  Most Common Values:
+    1. 'https://i.ytimg.com/vi/bltU-SQWrsg/default.jpg': 2 (0.01%)
+    2. 'https://i.ytimg.com/vi/0K2NELnIC8A/default.jpg': 2 (0.01%)
+    3. 'https://i.ytimg.com/vi/CAAvRwMXUkI/default.jpg': 2 (0.01%)
+    4. 'https://i.ytimg.com/vi/6cxjbDL9bk4/default.jpg': 2 (0.01%)
+    5. 'https://i.ytimg.com/vi/3PWOIxiXNjU/default.jpg': 1 (0.00%)
+
+description:
+  Unique Values: 28,472
+  Most Common Values:
+    1. 'Unknown': 2,166 (6.32%)
+    2. 'ÐÐ¾Ð²Ð¾ÑÑÐ¸ ÐÐÐ Ð½Ð°ÑÐµÐ³Ð¾ Ð¼Ð½ÐµÐ½Ð¸Ñ - ...': 119 (0.35%)
+    3. 'ÐÑ Ð¿Ð¾ÐºÐ°Ð·ÑÐ²Ð°ÐµÐ¼ ÑÐ¾, Ð¾ ÑÐµÐ¼ Ð´ÑÑÐ³...': 88 (0.26%)
+    4. 'ÐÐ¾Ð¶Ð°Ð»ÑÐ¹ÑÑÐ°, Ð½Ðµ Ð·Ð°Ð±ÑÐ²Ð°Ð¹ÑÐµ ÑÑ...': 82 (0.24%)
+    5. 'Ð ÐµÐ·ÐµÑÐ²Ð½ÑÐ¹ ÐºÐ°Ð½Ð°Ð» (1) - https://www.yo...': 70 (0.20%)
+
+6. DATA QUALITY SUMMARY
+--------------------------------------------------------------------------------
+Data Completeness: 100.00%
+Data Quality Score: Excellent
+
+================================================================================
+END OF REPORT
+================================================================================
