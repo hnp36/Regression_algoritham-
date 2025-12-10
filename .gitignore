@@ -1,0 +1,12 @@
+# Ignore large CSV files
+files/*.csv
+
+# Ignore cleaned Excel file
+files/cleaned/MERGED_ALL_FILES_cleaned.xlsx
+
+# Ignore virtual environment
+venv/
+
+# Ignore temporary files
+__pycache__/
+*.log
